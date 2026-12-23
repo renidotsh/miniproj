@@ -12,6 +12,28 @@ void caesar_cipher(char* message, int key) {
     }
 }
 
+// void caesar_cipher(char* message, int key) {
+
+//     while(*message) {
+
+//         // Only shifting alphabets and numbers
+
+//         char c = *message;
+
+//         if(c >= 'A' && c <= 'Z') {
+//             c = ((c - 'A' + key) % 26) + 'A'; 
+//         }
+//         else if(c >= 'a' && c <= 'z') {
+//             c = ((c - 'a' + key) % 26) + 'a'; 
+//         }
+//         else if(c >= '0' && c <= '9') {
+//             c = ((c - '0' + key) % 10) + '0';
+//         }
+
+//         message++;
+//     }
+// }
+
 void reverse_string(char* left) {
 
     char* right = left + strlen(left) - 1;
